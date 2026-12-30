@@ -1,8 +1,8 @@
-# 项目作品集 / Yinfeng Projects
+# Yinfeng Demo
 
-这里完整收录八个可独立运行或构建的项目源码，作为一个公开的学习与作品展示合集。仓库只包含源码、必要的公开素材、测试和运行说明；不会提交本机数据库、依赖目录、可执行文件、个人文档或浏览器配置。
+这里收录八个可独立运行或构建的演示项目，保留源代码、示例数据、公开素材、测试和运行说明。可先浏览[在线作品集](https://l2916838826-netizen.github.io/yinfeng-projects/)，或查看[环境与依赖](DEPENDENCIES.md)选择项目。
 
-首次运行请查看 [依赖说明](DEPENDENCIES.md)，按项目选择运行环境和安装命令。
+蜂窝头条和青禾市集放在 [yinfeng-projects](https://github.com/l2916838826-netizen/yinfeng-projects) 中。
 
 ## 项目一览
 
